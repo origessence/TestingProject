@@ -15,8 +15,8 @@ class HttpMethods:
         return result
 
     @staticmethod
-    def put(url, body, params):
-        result = requests.put(url, json=body, headers=HttpMethods.headers, cookies=HttpMethods.cookie, params={'key':params})
+    def put(url, body):
+        result = requests.put(url, json=body, headers=HttpMethods.headers, cookies=HttpMethods.cookie)
         return result
 
     @staticmethod
