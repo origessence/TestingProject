@@ -33,3 +33,15 @@ class GoogleMapsApi:
             print(result_post.status_code)
             return result_post
 
+
+        @staticmethod
+        def get_new_place(place_id):
+            get_resource = "/maps/api/place/get/json"
+            post_url = base_url + get_resource
+            print(post_url)
+
+            result_get = HttpMethods.get(post_url, "qaclick123", place_id)
+            print(result_get.url)
+            print(result_get.json())
+            print(result_get.status_code)
+            return result_get

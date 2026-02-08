@@ -5,8 +5,8 @@ class HttpMethods:
     cookie = ""
 
     @staticmethod
-    def get(url):
-        result = requests.get(url, headers=HttpMethods.headers, cookies=HttpMethods.cookie)
+    def get(url, key, place_id):
+        result = requests.get(url, headers=HttpMethods.headers, cookies=HttpMethods.cookie, params={'key':key, 'place_id': place_id})
         return result
 
     @staticmethod

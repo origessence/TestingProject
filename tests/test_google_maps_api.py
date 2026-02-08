@@ -8,3 +8,9 @@ class TestCreatePlace:
 
         print("Метод POST")
         result_post = GoogleMapsApi.create_new_place()
+        check_post = result_post.json()
+        place_id = check_post.get("place_id")  # получения place_id для метода GET
+
+
+        print("Метод GET")
+        result_get = GoogleMapsApi.get_new_place(place_id)  # отправка метода Get
