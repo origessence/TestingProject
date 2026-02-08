@@ -10,13 +10,13 @@ class HttpMethods:
         return result
 
     @staticmethod
-    def post(url, body):
-        result = requests.post(url, json=body, headers=HttpMethods.headers, cookies=HttpMethods.cookie)
+    def post(url, body, params):
+        result = requests.post(url, json=body, headers=HttpMethods.headers, cookies=HttpMethods.cookie, params={'key':params})
         return result
 
     @staticmethod
-    def put(url, body):
-        result = requests.put(url, json=body, headers=HttpMethods.headers, cookies=HttpMethods.cookie)
+    def put(url, body, params):
+        result = requests.put(url, json=body, headers=HttpMethods.headers, cookies=HttpMethods.cookie, params={'key':params})
         return result
 
     @staticmethod
