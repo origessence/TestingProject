@@ -28,4 +28,8 @@ class GoogleMapsApi:
             print(post_url)
 
             result_post = HttpMethods.post(post_url, json_create_new_place, "qaclick123")
+            print(result_post.url)
+            print(result_post.json())
+            print(result_post.status_code)
+            return result_post
 
